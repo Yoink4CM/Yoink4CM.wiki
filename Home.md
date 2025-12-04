@@ -49,7 +49,7 @@ The following variables can be modified:
 $Sitecode = “ABC:”
 Your company’s site code, so the script
 
-$networkshare = “\\Your Software Share\Configuration Manager\Auto Update\”
+$networkshare = “\\\Your Software Share\Configuration Manager\Auto Update\”
 This is the network share your Configuration Manager instance stores your content before uploading it to your distribution points. The script will automatically create monthly subfolders within the Auto Update folder so please don’t put other apps or packages in \Auto Update\.
 
 $CollectionID = ‘ABC00001’
