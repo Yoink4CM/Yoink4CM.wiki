@@ -34,7 +34,9 @@ Download and extract Yoink4CM files. Open the newly created folder, right click 
 Without admin rights, the integrate batch file will not be able to write to:
 
 "C:\Program Files\Yoink Software\"
+
 or
+
 "C:\Program Files (x86)\Microsoft Configuration Manager\AdminConsole\XmlStorage\Extensions\Actions\"
 
 
