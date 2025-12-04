@@ -31,6 +31,13 @@ To Uninstall Yoink4CM, simply delete the above 2 copies of Yoink Software.xml as
 
 Download and extract Yoink4CM files. Open the newly created folder, right click on “integrate_with_ConfigMgr (run as admin)” and run it as Administrator.
 
+Without admin rights, the integrate batch file will not be able to write to:
+
+"C:\Program Files\Yoink Software\"
+or
+"C:\Program Files (x86)\Microsoft Configuration Manager\AdminConsole\XmlStorage\Extensions\Actions\"
+
+
 You will be prompted for:
 
 * Site Code
@@ -57,3 +64,7 @@ Specify this if you wish to enable automatic deployment of packages / applicatio
 
 $DistributionPointGroup = "On Prem DPs"
 Enter the name of the distribution point packages and applications should be automatically distributed to.
+
+## Adding New Apps To Your Workflow
+
+[YouTube Video](https://www.youtube.com/watch?v=KxDeebGqss8)
