@@ -1,4 +1,6 @@
-Welcome to the Yoink4CM wiki!
+### Table of Contents
+Yoink4CM - scroll down
+[Audit2CM](https://github.com/Yoink4CM/Yoink4CM/wiki/Audit2CM)
 
 ## Prerequisites for Yoink4CM
 
