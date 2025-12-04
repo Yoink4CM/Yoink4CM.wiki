@@ -67,4 +67,16 @@ Enter the name of the distribution point packages and applications should be aut
 
 ## Adding New Apps To Your Workflow
 
-[YouTube Video](https://www.youtube.com/watch?v=KxDeebGqss8)
+[Example Video On YouTube - right click and open in new tab](https://www.youtube.com/watch?v=KxDeebGqss8)
+
+Within the Applications or Packages nodes, right click, select Yoink Software, then select either Edit Monthly software installer list or Edit Quarterly software installer list.
+
+You can add as many applications to the script as you like. To search the Winget repository you must first bring up a command prompt. Next, search Winget for the app you’re looking for. Here’s an example to search all Adobe products:
+
+winget search Adobe
+
+Note the ID of the application you’re looking for and add a new winget download line in the script under the monthly or quarterly section. For example:
+
+& winget download Adobe.Acrobat.Reader.64-bit -d $Tempfolder --accept-package-agreements --accept-source-agreements
+
+Once completed, save the file. Yoink4CM will download the new software next time it’s activated.
