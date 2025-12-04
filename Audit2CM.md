@@ -8,6 +8,8 @@ Streamline your security response and strengthen your Configuration Manager envi
 
 ## Documentation
 
+Download all files and folders in the Audit2CM folder.
+
 From a Powershell command line: 
 
 .\audit2cm.ps1 -TextFilePath ".\hostnames.txt" -CollectionName "Existing Device Collection" -SiteCode "ABC"
