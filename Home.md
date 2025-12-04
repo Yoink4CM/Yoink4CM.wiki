@@ -47,13 +47,13 @@ The above settings will be stored in C:\Program Files\Yoink Software\config.ps1 
 The following variables can be modified:
 
 $Sitecode = “ABC:”
-Your company’s site code, so the script
+Your company’s site code
 
 $networkshare = “\\\Your Software Share\Configuration Manager\Auto Update\”
 This is the network share your Configuration Manager instance stores your content before uploading it to your distribution points. The script will automatically create monthly subfolders within the Auto Update folder so please don’t put other apps or packages in \Auto Update\.
 
-$CollectionID = ‘ABC00001’
+$CollectionID = "ABC00001"
 Specify this if you wish to enable automatic deployment of packages / applications to a test collection. Enter “1” if you don’t wish to enable auto deployments.
 
-$DistributionPointGroup = ‘On Prem DPs’
+$DistributionPointGroup = "On Prem DPs"
 Enter the name of the distribution point packages and applications should be automatically distributed to.
