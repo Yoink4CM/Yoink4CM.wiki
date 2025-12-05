@@ -2,6 +2,7 @@
 * Yoink4CM - scroll down
 * [AD Compliance Guard](https://github.com/Yoink4CM/Yoink4CM/wiki/AD-Compliance-Guard)
 * [Audit2CM](https://github.com/Yoink4CM/Yoink4CM/wiki/Audit2CM)
+* [CleanAD](https://github.com/Yoink4CM/Yoink4CM/wiki/CleanAD)
 
 ## Prerequisites for Yoink4CM
 
