@@ -14,14 +14,14 @@ From a Powershell command line:
 
 .\audit2cm.ps1 -TextFilePath ".\hostnames.txt" -CollectionName "Existing Device Collection" -SiteCode "ABC"
 
-PARAMETER TextFilePath
+### Parameter: TextFilePath
 The full path to the text file containing the list of computer hostnames.
 Each hostname should be on a new line.
 
-PARAMETER CollectionName
+### Parameter: CollectionName
 The name of the Configuration Manager device collection to which devices will be added. This collection must already exist.
 
-PARAMETER SiteCode
+### Parameter: SiteCode
 Your Configuration Manager site code (e.g., "P01", "MEM").
 
 
