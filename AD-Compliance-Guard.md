@@ -1,6 +1,6 @@
 AD Compliance Guard quickly finds computers that won’t properly rejoin your domain during deployment, preventing frustrating re-imaging issues and saving IT teams valuable time.
 
-## Pre-Requisites
+## Prerequisites
 
 Ensure the following:
 
