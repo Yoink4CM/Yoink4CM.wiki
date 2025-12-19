@@ -6,6 +6,7 @@ Create a new app in Configuration Manager using drag and drop!
 ## Documentation
 
 Yoink4CM must already be integrated with Configuration Manager console.  Auto App will use the settings specified in: 
+
 C:\Program Files\Yoink Software\config.ps1
 
 Copy your installer files to the same folder as Auto App.  The .msi should be in the same folder, however dependencies can be in sub folders if that's how the vendor supplied the software.
