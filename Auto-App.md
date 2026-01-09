@@ -15,7 +15,7 @@ In the above screenshot you would simply drag and drop msodbcsql.msi onto the "_
 
 <img width="647" height="605" alt="auto_app_commands" src="https://github.com/user-attachments/assets/bc6fa996-efc0-48c5-aaea-12cf41310ab2" />
 
-Change the command line string if needed.  It will default to: 'msiexec /i "filename" /qn' but you may need to specify additional switches.  
+Change the command line string if needed.  It will default to: 'msiexec /i "filename" /qn' but you may need to specify additional switches.  If your files were downloaded from winget, Auto App will read the silent install parameters if it detects the .yaml file.
 
 If changing the command line string you must re-enter 'msiexec /i "filename"' followed by any arguments. 
 
