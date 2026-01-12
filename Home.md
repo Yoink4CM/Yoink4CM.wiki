@@ -4,6 +4,7 @@
 * [Audit2CM](https://github.com/Yoink4CM/Yoink4CM/wiki/Audit2CM)
 * [Auto App](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-App)
 * [Auto Package](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-Package)
+* [Auto WIM](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-WIM)
 * [CleanAD](https://github.com/Yoink4CM/Yoink4CM/wiki/CleanAD)
 * [Bug fixes](https://github.com/Yoink4CM/Yoink4CM/wiki/Bug-Fixes)
 
