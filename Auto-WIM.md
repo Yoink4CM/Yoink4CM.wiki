@@ -5,7 +5,7 @@ Upload a .wim file to Configuration Manager using drag and drop!
 
 ## Documentation
 
-Auto WIM will reference your yoink4cm settings to determine network share, site code and distribution points.  It will also request admin privileges temporarily to inspect the specified WIM file to determine name and version.  
+Auto WIM will reference your Yoink4cm settings to determine network share, site code and distribution points.  It will also request admin privileges temporarily to inspect the specified WIM file to determine name and version.  
 
 By default, image # 1 is selected.
 
