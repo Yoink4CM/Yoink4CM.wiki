@@ -3,6 +3,7 @@
 * [AD Compliance Guard](https://github.com/Yoink4CM/Yoink4CM/wiki/AD-Compliance-Guard)
 * [Audit2CM](https://github.com/Yoink4CM/Yoink4CM/wiki/Audit2CM)
 * [Auto App](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-App)
+* [Auto OSUP](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-OSUP)
 * [Auto Package](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-Package)
 * [Auto WIM](https://github.com/Yoink4CM/Yoink4CM/wiki/Auto-WIM)
 * [CleanAD](https://github.com/Yoink4CM/Yoink4CM/wiki/CleanAD)
