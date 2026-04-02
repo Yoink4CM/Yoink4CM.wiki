@@ -1,3 +1,6 @@
+## April 2, 2026
+* Not a bug fix - prepopulated some additional common apps into Yoink4CM monthly and quarterly download scripts as requested from a user
+
 ## March 19, 2026
 * integrate_with_ConfigMgr (run as administrator).bat - added code to detect console in "C:\Program Files (x86)\Microsoft Endpoint Manager" or "C:\Program Files (x86)\Microsoft Configuration Manager" 
 
