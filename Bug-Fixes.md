@@ -1,3 +1,8 @@
+## December 8, 2026
+* Fixed several bugs in the installer and main Yoink4CM loop logic
+* Added the ability to delete stale Yoink4CM packages that are still deployed
+ - if automatic deployment to a test device collection was enabled, apps and packages would previously not delete and it could be cumbersome to manually clean up the deployments.
+
 ## April 2, 2026
 * Not a bug fix - prepopulated some additional common apps into Yoink4CM monthly and quarterly download scripts as requested from a user
 
